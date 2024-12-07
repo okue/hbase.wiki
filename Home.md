@@ -3,5 +3,5 @@
 ```shell
 mkdir docs
 asciidoctor src/main/asciidoc/book.adoc -o docs/index.html
-mv src/main/asciidoc/images/* docs/
+ln -s src/site/resources/images/* docs/
 ```
